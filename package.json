@@ -35,7 +35,7 @@
         "application-configuration"
     ],
     "devDependencies": {
-        "rollup": "^4.0.0",
+        "rollup": "^5.0.0",
         "rollup-plugin-typescript2": "^0.37.0",
         "ts-node": "^10.9.1",
         "typescript": "^7.0.0"
